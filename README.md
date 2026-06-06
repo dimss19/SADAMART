@@ -1,67 +1,218 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🪑 Sadam Art - Rebuild Furniture E-Commerce
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+## 📖 Deskripsi Project
 
-## About Laravel
+Sadam Art merupakan aplikasi web berbasis Laravel yang dirancang untuk membantu proses pemasaran dan penjualan produk mebel rebuild secara online. Furniture rebuild adalah produk mebel yang telah direstorasi, diperbaiki, atau dibangun kembali dari bahan maupun furnitur lama sehingga memiliki kualitas yang baik dan nilai estetika yang tinggi.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Website ini memungkinkan pelanggan untuk melihat katalog produk, memperoleh informasi detail mengenai produk, serta melakukan pemesanan secara lebih mudah dan efisien. Dengan adanya platform ini, Sadam Art dapat memperluas jangkauan pemasaran dan meningkatkan pengalaman pelanggan dalam berbelanja furniture secara online.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Selain sebagai media penjualan, sistem ini juga mendukung konsep keberlanjutan (sustainability) melalui pemanfaatan kembali furnitur yang masih memiliki nilai guna sehingga dapat mengurangi limbah dan mendukung penggunaan sumber daya yang lebih bijak.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+---
 
-## Learning Laravel
+## ✨ Fitur Utama
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+### Untuk Pengguna
+- Melihat katalog produk furniture
+- Melihat detail produk
+- Mencari produk berdasarkan kategori
+- Menambahkan produk ke keranjang
+- Melakukan pemesanan produk
+- Melihat informasi kontak dan profil perusahaan
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+### Untuk Admin
+- Mengelola data produk
+- Menambah produk baru
+- Mengubah informasi produk
+- Menghapus produk
+- Mengelola data pelanggan
+- Mengelola transaksi penjualan
+- Memantau aktivitas penjualan
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 2000 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-## Laravel Sponsors
+## 🛠️ Teknologi yang Digunakan
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel [Patreon page](https://patreon.com/taylorotwell).
+- Laravel
+- PHP
+- MySQL
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+- Composer
 
-### Premium Partners
+---
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Cubet Techno Labs](https://cubettech.com)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[Many](https://www.many.co.uk)**
-- **[Webdock, Fast VPS Hosting](https://www.webdock.io/en)**
-- **[DevSquad](https://devsquad.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[OP.GG](https://op.gg)**
-- **[WebReinvent](https://webreinvent.com/?utm_source=laravel&utm_medium=github&utm_campaign=patreon-sponsors)**
-- **[Lendio](https://lendio.com)**
+## 📂 Struktur Project
 
-## Contributing
+```text
+sadam-art/
+│
+├── app/
+├── bootstrap/
+├── config/
+├── database/
+├── public/
+├── resources/
+├── routes/
+├── storage/
+├── tests/
+│
+├── artisan
+├── composer.json
+├── package.json
+└── README.md
+```
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+---
 
-## Code of Conduct
+## ⚙️ Persyaratan Sistem
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Sebelum menjalankan aplikasi, pastikan telah terinstal:
 
-## Security Vulnerabilities
+- PHP 8.1 atau lebih baru
+- Composer
+- MySQL / MariaDB
+- Node.js dan NPM
+- Laravel
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+---
 
-## License
+## 🚀 Cara Instalasi
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-"# SADAMART" 
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/USERNAME/sadam-art.git
+```
+
+Masuk ke folder project:
+
+```bash
+cd sadam-art
+```
+
+### 2. Install Dependency PHP
+
+```bash
+composer install
+```
+
+### 3. Salin File Environment
+
+```bash
+cp .env.example .env
+```
+
+atau pada Windows:
+
+```bash
+copy .env.example .env
+```
+
+### 4. Generate Application Key
+
+```bash
+php artisan key:generate
+```
+
+### 5. Konfigurasi Database
+
+Buka file `.env` lalu sesuaikan:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=sadam_art
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+### 6. Jalankan Migrasi Database
+
+```bash
+php artisan migrate
+```
+
+Jika menggunakan seeder:
+
+```bash
+php artisan db:seed
+```
+
+### 7. Install Dependency Frontend
+
+```bash
+npm install
+```
+
+### 8. Build Asset Frontend
+
+```bash
+npm run build
+```
+
+atau saat development:
+
+```bash
+npm run dev
+```
+
+### 9. Jalankan Server Laravel
+
+```bash
+php artisan serve
+```
+
+Aplikasi dapat diakses melalui:
+
+```text
+http://127.0.0.1:8000
+```
+
+---
+
+## 📋 Cara Penggunaan
+
+### Sebagai Pengunjung
+
+1. Buka website melalui browser.
+2. Lihat katalog produk yang tersedia.
+3. Pilih produk yang diinginkan.
+4. Baca detail produk.
+5. Lakukan pemesanan sesuai prosedur yang tersedia.
+
+### Sebagai Admin
+
+1. Login ke halaman administrator.
+2. Kelola data produk.
+3. Tambahkan produk baru.
+4. Perbarui informasi produk.
+5. Kelola data transaksi dan pelanggan.
+
+---
+
+## 🎯 Tujuan Pengembangan
+
+- Mempermudah pemasaran produk mebel rebuild.
+- Menjangkau pelanggan secara lebih luas melalui platform digital.
+- Meningkatkan efisiensi pengelolaan data produk dan transaksi.
+- Mendukung konsep keberlanjutan melalui pemanfaatan kembali furnitur yang direstorasi.
+
+---
+
+## 👨‍💻 Author
+
+**Adimus Ricky**
+
+Information Technology Student
+
+GitHub: https://github.com/dimss19
+
+---
+
+## 📄 License
+
+Project ini dibuat untuk kebutuhan pembelajaran, penelitian, dan pengembangan sistem informasi penjualan mebel berbasis web.
